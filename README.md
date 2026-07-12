@@ -2,45 +2,57 @@
   <img src="assets/alexai-logo-temp-v1.png" alt="AlexAI Systems" width="760">
 </p>
 
-<h1 align="center">AlexAI-Admin</h1>
+<div align="center">
 
-<p align="center">
-  <strong>Owner and operator of <a href="https://github.com/AlexAI-Systems">AlexAI Systems</a> · Building TermiGram</strong>
-</p>
+# Alex
 
-<p align="center">
-  <a href="https://t.me/TermiGram_Robot">Open TermiGram</a>
-  ·
-  <a href="https://docs.termigram.com/en/docs/">Documentation</a>
-  ·
-  <a href="https://docs.termigram.com/en/docs/getting-started/">Getting Started</a>
-  ·
-  <a href="https://t.me/TermiGram_Support_Bot">Support</a>
-</p>
+**Creator & Lead Developer of [TermiGram](https://www.termigram.com/) · Owner of [AlexAI Systems](https://github.com/AlexAI-Systems)**
 
-## Current focus
+Building focused, reliable tools for real remote infrastructure workflows.
 
-I lead **AlexAI Systems**, where our current and exclusive product focus is **TermiGram**.
+[Open TermiGram](https://t.me/TermiGram_Robot) · [Documentation](https://docs.termigram.com/en/docs/) · [AlexAI Systems](https://github.com/AlexAI-Systems)
 
-TermiGram is a Telegram Mini App for real server work. It brings interactive SSH sessions, SFTP file management, reusable server profiles, command snippets, controlled sharing, SSH key workflows, credential protection, and AI-assisted technical guidance into one focused experience.
+</div>
 
-## What TermiGram includes
+## About
 
-- [**Interactive SSH terminal**](https://docs.termigram.com/en/docs/terminal/) — real shell sessions with tabs, mobile keys, clipboard controls, and notifications.
-- [**SFTP file manager**](https://docs.termigram.com/en/docs/sftp/) — browse, upload, download, create, edit, rename, and remove remote files without leaving Telegram.
-- [**Server profiles**](https://docs.termigram.com/en/docs/server-profiles/) — save, search, check, organize, and reuse server connections.
-- [**Command snippets**](https://docs.termigram.com/en/docs/snippets/) — maintain a reusable command library and send saved commands to the active terminal.
-- [**Controlled Share Links**](https://docs.termigram.com/en/docs/share-links/) — choose revocable Guest access or Full access profile copies with expiry and activation controls.
-- [**Master Password**](https://docs.termigram.com/en/docs/master-password/) — add an optional device-side protection layer for saved SSH passwords and private keys.
-- [**SSH key workflows**](https://docs.termigram.com/en/docs/ssh-keys/) — generate keys, use existing credentials, parse SSH config, and transfer profiles carefully.
-- [**AI assistant**](https://docs.termigram.com/en/docs/ai-assistant/) — get practical guidance on TermiGram, SSH, Linux, and terminal workflows.
+I lead **AlexAI Systems** and created **TermiGram**, our primary product and current development focus.
 
-## Built for real server access
+My role combines product ownership with hands-on engineering: setting direction, shaping the technical architecture, leading core implementation, and turning real operational needs into a clear and dependable product experience.
 
-TermiGram opens actual SSH and SFTP sessions. It does not bypass server authentication, make unreachable infrastructure available, or replace server-side security policies.
+## Leadership & Engineering
 
-TermiGram is under active development. Its core product repositories are currently private.
+As the owner of AlexAI Systems and lead developer of TermiGram, I focus on:
 
-## Explore TermiGram
+- Defining product vision, priorities, and long-term direction.
+- Leading architecture and core product engineering.
+- Connecting product decisions with implementation and delivery.
+- Maintaining strong standards for security, reliability, and usability.
+- Keeping documentation, releases, and operational quality aligned with the product.
 
-[Open the Web App](https://t.me/TermiGram_Robot) · [Read the documentation](https://docs.termigram.com/en/docs/) · [Review security and privacy](https://docs.termigram.com/en/docs/security/) · [Contact support](https://t.me/TermiGram_Support_Bot)
+## TermiGram
+
+**TermiGram** is a Telegram Mini App for real SSH and SFTP workflows.
+
+It brings essential server work into one focused experience:
+
+- Interactive SSH terminal sessions.
+- SFTP file management.
+- Reusable server profiles and command snippets.
+- SSH key workflows and optional Master Password protection.
+- Controlled Share Links.
+- AI-assisted technical guidance.
+
+AlexAI Systems is currently focused exclusively on developing and improving TermiGram.
+
+## Engineering Principles
+
+- **Purpose before complexity.** Every feature should solve a real problem.
+- **Security by design.** Protection belongs in the foundation.
+- **Reliability in daily use.** Core workflows must remain dependable.
+- **Clarity over noise.** Interfaces and systems should be easy to understand.
+- **Continuous refinement.** Strong products grow through thoughtful iteration.
+
+## Links
+
+[TermiGram Website](https://www.termigram.com/) · [Documentation](https://docs.termigram.com/en/docs/) · [Security and Privacy](https://docs.termigram.com/en/docs/security/) · [Support](https://t.me/TermiGram_Support_Bot)
